@@ -151,17 +151,6 @@ export default function LoginPage() {
                             }
                         />
 
-                        {/* Demo credential hint */}
-                        <div style={{
-                            background: 'rgba(14,165,233,0.1)', border: '1px solid rgba(14,165,233,0.25)',
-                            borderRadius: '8px', padding: '10px 12px', marginBottom: '18px', fontSize: '0.77rem',
-                            color: 'rgba(255,255,255,0.65)', lineHeight: 1.7,
-                        }}>
-                            <strong style={{ color: 'rgba(255,255,255,0.85)' }}>Demo Credentials</strong><br />
-                            🔑 Admin: <code>admin</code> / <code>admin123</code><br />
-                            👤 User:&nbsp; <code>user1</code> / <code>user123</code>
-                        </div>
-
                         <button
                             type="submit"
                             className="btn btn-primary w-full"
